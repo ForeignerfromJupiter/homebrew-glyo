@@ -1,6 +1,6 @@
 cask "glyo" do
-  version "1.0.1"
-  sha256 "14406e7064aec4bfeb7650493340b31cc415f46fb311d4d121587c0d24ec795a"
+  version "1.0.2"
+  sha256 "8cbe0685d7c08bbe82db88aa4b6326f5704f71bfab7c07db588136088a387940"
 
   url "https://github.com/ForeignerfromJupiter/glyo/releases/download/v#{version}/Glyo-#{version}.dmg"
   name "Glyo"
